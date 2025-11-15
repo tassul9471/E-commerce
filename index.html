@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Catalog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Swiftbuy</h1>
+        <div class="cart-icon">
+            🛒 <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <!-- FILTERS + SEARCH -->
+    <section class="filters">
+
+        <!-- SEARCH BAR (correct position) -->
+        <input type="text" id="searchInput" placeholder="Search products...">
+
+        <select id="categoryFilter">
+            <option value="all">All Categories</option>
+            <option value="accessories">Accessories</option>
+            <option value="backpack">Backpack</option>
+            <option value="ceramic mug">Ceramic Mug</option>
+            <option value="smartphone">Smartphone</option>
+            <option value="sport cap">Sport Cap</option>
+        </select>
+
+        <select id="priceFilter">
+            <option value="all">All Prices</option>
+            <option value="low">Below ₹500</option>
+            <option value="mid">₹500–₹1500</option>
+            <option value="high">Above ₹1500</option>
+        </select>
+
+    </section>
+
+    <section class="products" id="productList"></section>
+
+    <section class="cart" id="cart">
+        <h2>Shopping Cart</h2>
+        <ul id="cartItems"></ul>
+        <p id="total">Total: ₹0</p>
+        <p id="tax">GST (18%): ₹0</p>
+        <p id="grandTotal">Grand Total: ₹0</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

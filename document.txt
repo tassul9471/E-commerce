@@ -1,0 +1,20 @@
+E-Commerce Product catalog 
+
+
+Project Overview:
+Build a product catalog using HTML, CSS, and JavaScript. Users can view products, filter them by category and price, add items to a shopping cart, and see total prices including taxes. The cart uses Local Storage so data is saved on page reload. The design will be responsive for all devices.
+
+
+Requirements:
+Display products in a grid layout.
+Filter products by category and price.
+Add products to a shopping cart.
+Calculate total price including taxes.
+Make the design responsive.
+
+
+Technologies:
+HTML5 – structure of the page
+CSS3 – styling and layout
+JavaScript – filtering, cart functionality, calculations
+Local Storage – save cart data
